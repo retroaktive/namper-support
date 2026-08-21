@@ -2,8 +2,7 @@
 
 _Last updated: August 21, 2026_
 
-NAMper is a free guitar amp and effects app for iOS, developed by
-retroaktive.
+NAMper is a free guitar amp and effects app for iOS, developed by Evgeny Stepanov.
 
 ## The short version
 
