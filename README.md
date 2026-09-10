@@ -6,6 +6,6 @@ effect graph, a 4-track sync looper, sampler pads, backing tracks and
 full MIDI control.
 
 **Questions, bug reports, feature requests** — please
-[open an issue](https://github.com/retroaktive/namper-support/issues).
+[open an issue](https://gitlab.com/retroaktive/namper-support/-/issues).
 
 **Privacy policy**: [PRIVACY.md](PRIVACY.md)

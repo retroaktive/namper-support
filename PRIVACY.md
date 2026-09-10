@@ -41,4 +41,4 @@ under your control.
 ## Contact
 
 Questions about this policy: open an issue at
-https://github.com/retroaktive/namper-support/issues
+https://gitlab.com/retroaktive/namper-support/-/issues
